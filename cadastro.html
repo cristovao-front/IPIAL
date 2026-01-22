@@ -11,7 +11,7 @@
 <body>
   <section>
     <div class="logotipo">
-      <img src="img/ipial_logo.jpg" alt="Logotipo">
+      <img src="img/IPIAL.jpeg" alt="Logotipo">
     </div>
     <h1 class="titulo">Cadastro Escolar</h1>
 
@@ -42,22 +42,17 @@
           <option value="feminino">Feminino</option>
         </select>
       </div>
-      <div class="campo cursos">
-        <label for="curso">Curso:</label>
-        <div class="curso-opcoes">
-          <div class="curso-opcao">
-            <input type="radio" id="informatica" name="curso" value="informática" >
-            <label for="informatica">Informática</label>
-            <input type="radio" id="eletricidade" name="curso" value="eletricidade" >
-            <label for="eletricidade">Eletricidade</label>
-          </div>
-          <div class="curso-opcao">
-            <input type="radio" id="eletronica" name="curso" value="eletrônica" >
-            <label for="eletronica">Eletrônica</label>
-            <input type="radio" id="construcao" name="curso" value="construção cívil" >
-            <label for="construcao">Construção Cívil</label>
-          </div>
-        </div>
+      
+      <div class="campo">
+        <label for="curso">Curso</label>
+
+        <select name="curso" id="curso" >
+          <option value="informatica">informatica</option>
+          <option value="construção civil">Construção Civil</option>
+          <option value="eletricidade">Eletricidade</option>
+          <option value="Eletronica e telecomunicação">Eletronica e Telecomunicação</option>
+        </select>
+
       </div>
       <div class="campo">
         <label for="certificado">Seu Certificado da 9ª classe:</label>
@@ -65,14 +60,13 @@
       </div>
 
       <div class="botoes">
-       <a href="index.html"><button  class="botao" id="btn-enviar" type="submit">Enviar</button></a>
-
+       <button  class="botao" id="btn-enviar" type="submit">Enviar</button>
        <a href="index.html"> <button  class="botao voltar" type="button">Voltar</button> </a>
       </div>
 
     </form>
   </section>
-  <script src="./js/admissão.js" ></script>
+  <script src="./js/cadastro.js" ></script>
 </body>
 
 </html>

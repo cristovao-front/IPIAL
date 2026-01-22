@@ -9,7 +9,7 @@ document.getElementById('formLogin').addEventListener('submit', function(event){
   const senhaCorreta = "0000";
 
   if (email === emailCorreto && senha === senhaCorreta) {
-    window.location.href = "adm_log.html"; // Vai para o painel
+    window.location.href = "estudante_login.html"; // Vai para o painel
   } else {
     alert("Email ou senha incorretos!");
   }

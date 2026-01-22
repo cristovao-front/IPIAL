@@ -1,38 +1,54 @@
-let candidatos = JSON.parse(localStorage.getItem("inscritos")) || [];
+// pegar lista de candidatos
+function pegarCandidatos() {
+  let dados = localStorage.getItem("candidatos");
 
-function mostrarLista(lista = candidatos) {
-  const corpo = document.getElementById("corpoTabela");
-  corpo.innerHTML = "";
+  if (!dados) {
+    localStorage.setItem("candidatos", '{"listaCandidatos": []}');
+    dados = localStorage.getItem("candidatos");
+  }
 
-  lista.forEach(c => {
-    const linha = document.createElement("tr");
-    linha.innerHTML = `
-      <td>c.nome</td>
-      <td>{c.bi}</td>
-      <td>c.curso</td>
-      <td>{c.status || "Pendente"}</td>
-    `;
-    corpo.appendChild(linha);
+  dados = JSON.parse(dados);
+  
+  return dados.listaCandidatos
+}
+
+function montarCorpoTabela () {
+  const corpoDaTabela = document.getElementById("corpoTabela")
+
+  const candidatos = pegarCandidatos()
+  console.log(candidatos)
+
+  // montandoCorpo da tabela 
+  candidatos.forEach(linha => {
+
+    // criando linha
+    const linhaDoCorpo = document.createElement('tr')
+
+    // adicionando valores da linha
+    // coluna nome
+    const colunaNome = document.createElement('td')
+    colunaNome.textContent = linha.nome 
+    linhaDoCorpo.appendChild(colunaNome)
+
+    // coluna bi
+    const colunaBi = document.createElement('td')
+    colunaBi.textContent = linha.bi 
+    linhaDoCorpo.appendChild(colunaBi)
+
+    // coluna curso
+    const colunaCurso = document.createElement('td')
+    colunaCurso.textContent = linha.curso 
+    linhaDoCorpo.appendChild(colunaCurso)
+
+    // coluna Status
+    const colunaEstado = document.createElement('td')
+    colunaEstado.textContent = linha.estado 
+    linhaDoCorpo.appendChild(colunaEstado)
+  
+    corpoDaTabela.appendChild(linhaDoCorpo)
   });
 }
 
-function filtrarAprovados() {
-  const aprovados = candidatos.filter(c => c.status === "Aprovado");
-  mostrarLista(aprovados);
-}
-function filtrarReprovados() {
-  const reprovados = candidatos.filter(c => c.status === "Reprovado");
-  mostrarLista(reprovados);
-}
 
-function ordenarPorNome() {
-  const ordenados = [...candidatos].sort((a, b) => a.nome.localeCompare(b.nome));
-  mostrarLista(ordenados);
-}
+montarCorpoTabela()
 
-function gerarPDF() {
-  const relatorio = document.getElementById("relatorio");
-  html2pdf().from(relatorio).save("relatorio.pdf");
-}
-
-window.onload = mostrarLista;

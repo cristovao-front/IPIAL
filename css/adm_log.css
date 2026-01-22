@@ -1,0 +1,87 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(80deg,#f4f4f7,#0000ff98);
+    padding: 20px;
+}
+
+/* Título */
+h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Botões */
+nav {
+    margin-bottom: 20px;
+    text-align: center;
+
+}
+
+.botao {
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.botao:hover {
+    background-color: #3e8e41;
+}
+
+/*botao casa*/
+
+#casa {
+
+    background-color: #0754e2;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 10px;
+    margin-right: 10px;
+    margin-top: 12px;
+    margin-left: 50%;
+
+}
+
+#casa:hover {
+    background-color: #0c0fe4;
+}
+
+
+
+
+
+/* Tabela */
+#tabela {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+#tabela th,
+#tabela td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+#tabela th {
+    background-color: #333;
+    color: #fff;
+}
+
+#tabela tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+#tabela tr:hover {
+    background-color: #ddd;
+}

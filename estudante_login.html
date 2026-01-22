@@ -1,16 +1,20 @@
 <html>
+
 <head>
   <title>Painel do Administrador</title>
-      <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/adm_log.css">
 </head>
+
 <body>
   <h2>Lista de Candidatos</h2>
-
-  <button onclick="filtrarAprovados()">Aprovados</button>
-  <button onclick="filtrarReprovados()">Reprovados</button>
-  <button onclick="ordenarPorNome()">Ordenar A-Z</button>
-  <button onclick="gerarPDF()">Exportar PDF</button>
+  <nav>
+    <button onclick="filtrarAprovados()" class="botao">Aprovados</button>
+    <button onclick="filtrarReprovados()" class="botao">Reprovados</button>
+    <button onclick="ordenarPorNome()" class="botao">Ordenar A-Z</button>
+    <button onclick="gerarPDF()" class="botao">Exportar PDF</button>
+  </nav>
 
   <div id="relatorio">
     <table border="1" id="tabela">
@@ -22,15 +26,17 @@
           <th>Status</th>
         </tr>
       </thead>
-	  
+
       <tbody id="corpoTabela">
         <!-- JS vai preencher aqui -->
       </tbody>
     </table>
   </div>
 
-  <script src="admin.js"></script>
+  <script src="js/ADM.JS.js"></script>
   <script src="html2pdf.bundle.min.js"></script> <!-- Biblioteca PDF -->
-</body>
-</html>
 
+  <a href="index.html"> <button id="casa">casa</button></a>
+</body>
+
+</html>
