@@ -1,0 +1,136 @@
+body
+
+/*corpo de todas as paginas*/
+    {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(209, 219, 236);
+}
+
+section
+
+/*secao de foco*/
+    {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    position: relative;
+}
+
+.titulo {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+#formulario {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.botao
+
+/*botoes de enviar e login*/
+    {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 15px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.botao:hover {
+    background-color: #0069d9;
+}
+
+.voltar {
+    background-color: #ccc;
+    color: #333;
+    padding: 10px;
+    margin: 9px;
+    border-radius: 15px;
+    text-decoration: none;
+}
+
+.voltar:hover {
+    background-color: #aaa;
+}
+
+.logotipo {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 100px;
+    height: auto;
+}
+
+.logotipo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.campo {
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.campo input,
+.campo select {
+    width: 100%;
+    height: 30px;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.campo input:focus,
+.campo select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.cursos {
+    display: flex;
+    flex-direction: column;
+}
+
+.curso-opcoes {
+    display: flex;
+    flex-direction: column;
+}
+
+.curso-opcao {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.botoes {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+
+}

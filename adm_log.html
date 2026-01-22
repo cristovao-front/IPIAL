@@ -1,0 +1,62 @@
+<html>
+<head>
+  <title>Painel do Administrador</title>
+      <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <h2>Lista de Candidatos</h2>
+
+  <button onclick="filtrarAprovados()">Aprovados</button>
+  <button onclick="filtrarReprovados()">Reprovados</button>
+  <button onclick="ordenarPorNome()">Ordenar A-Z</button>
+  <button onclick="gerarPDF()">Exportar PDF</button>
+
+  <div id="relatorio">
+    <table border="1" id="tabela">
+      <thead>
+        <tr>
+          <th>Nome</th>
+          <th>BI</th>
+          <th>Curso</th>
+          <th>Status</th>
+        </tr>
+
+        <tr>
+          <td>cristovao tiago</td>
+          <td>LA8348762946274692</td>
+          <td>informatica</td>
+          <td>aprovado</td>
+        </tr>
+          <tr>
+          <td>stovao tiago</td>
+          <td>LA8348762946274692</td>
+          <td>informatica</td>
+          <td>reprovado</td>
+        </tr>
+          <tr>
+          <td>istovao tiago</td>
+          <td>LA8348762946274692</td>
+          <td>informatica</td>
+          <td>aprovado</td>
+        </tr>
+          <tr>
+          <td>ristovao tiago</td>
+          <td>LA8348762946274692</td>
+          <td>informatica</td>
+          <td>aprovado</td>
+        </tr>
+      </thead>
+	  
+      <tbody id="corpoTabela">
+        <!-- JS vai preencher aqui -->
+      </tbody>
+    </table>
+  </div>
+
+  <script src="js/ADM.JS.js"></script>
+  <script src="html2pdf.bundle.min.js"></script> <!-- Biblioteca PDF -->
+
+  <a href="index.html">casa</a>
+</body>
+</html>

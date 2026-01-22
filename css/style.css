@@ -1,0 +1,219 @@
+html{
+    scroll-behavior: smooth;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+
+}
+body{
+    background-image: url("ChatGPT\ Image\ 12_01_2026\,\ 23_41_37.png");
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+header{ 
+width: 100%;
+display: flex;
+padding: 50px;
+align-items: center;
+justify-content: space-between;
+height: 100px;
+margin-bottom: 100px;
+background-color: rgba(0, 0, 255, 0.418);
+
+}
+
+
+.logo {  
+    margin-top: 30px;
+    display: flex;  
+    align-items: center;
+    animation: inicio .6s ease-in-out ;
+}
+@keyframes inicio{
+    0%{
+        transform:translateX(-200px);
+    }
+
+
+    100%{
+        transform: translateX(0);
+    }
+}
+
+.logo .imag{
+     width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.nav ul{
+display: flex;
+gap: 2rem;
+}
+
+.nav ul li{
+    display: flex;
+    flex-direction: column;
+list-style: none;
+
+}
+.nav a{ 
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+}
+.nav ul li:hover{
+    transform: scale(106%);
+}
+
+        /*ESTE É O MEU HEADER */
+.tema{ margin-top: 500px;
+    display: flex;
+    align-items: center;
+    font-size: 25px;
+    margin-bottom: 5px;
+    padding: 20px;
+}
+
+
+.logo{ 
+ 
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-bottom: 30px;
+    font-size: 20px;
+    font-weight: bolder;
+}     
+
+.logo a{
+    color: black;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+.logo img{
+    margin: 5px;
+}
+.logo a:hover{
+    transform: scale(105%);
+    color: blue;
+    
+}
+
+       /*FIM */
+
+       /*ESTE É O MEU SECTION */
+
+
+section{
+    display: flex;   
+     justify-content: center;
+}
+.conteudo{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: justify;
+    padding: 20px;
+    
+}
+.subtema{
+    text-align: center;
+    padding: 5px;
+}
+.paragrafo{
+    padding: 20px;
+    font-size: 20px;
+}
+       /* LOGIN */
+     
+.convite{ 
+    text-align: center;
+    margin: 35px;
+
+}
+h2{
+    font-size: 34px;
+}
+h3{
+    font-size: 20px;
+    margin-bottom: 50px;
+}
+.logins{ 
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    font-size: 15px;
+}
+.logins a{ 
+    text-decoration: none;
+    border-radius: 18px;
+    padding: 16px;
+    font-size: 18px;
+    color: black;
+    font-weight: bolder;
+    background-color:  rgba(0, 0, 255, 0.418);
+    
+    animation: pulsa .9s infinite;
+}
+@keyframes pulsa {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+
+.logins a:hover{
+    animation: none;
+}
+.rp{
+    width: 100%;
+    padding: 20px;
+}
+
+
+.footer {
+  background-color: rgba(255, 255, 255, 0.555);
+  color: black;
+  display: flex;
+  justify-content: space-around;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-column {
+  width: 45%;
+}
+
+.footer-column h3 {
+  margin-bottom: 10px;
+}
+
+.footer-column p {
+  margin: 5px 0;
+}
+/* Responsivo para telas pequenas */
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-column {
+    width: 90%;
+  }
+}
+
